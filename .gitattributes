@@ -1,0 +1,5 @@
+# Preserve packaged source bytes across platforms.
+* -text
+*.ttf binary
+*.tga binary
+*.png binary

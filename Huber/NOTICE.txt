@@ -1,0 +1,26 @@
+Huber 0.1.1
+Run with the Pack
+Modified 2026-12-30 for WoW Forever by the Huber contributors.
+
+Huber is an independent, modified edition of portions of Wuber 3.0.1
+by Anita Lift. Original project https://www.curseforge.com/wow/addons/wuber
+Creator https://www.curseforge.com/members/anitalift/projects
+Wuber is credited for its interface and source work. No affiliation or
+endorsement is implied.
+
+Huber uses GPL-3.0-only. The full license accompanies this addon in LICENSE.
+The Lua, XML and TOC are provided in source form. This software comes without
+warranty. See LICENSE for redistribution and modification terms.
+
+Original files adapted for Huber include Core/Base, Core/Runtime, Core/Places,
+Drive/Core, Drive/Queue, Drive/Trade, Net/Base, Net/Channels, Net/Transport,
+Net/Inbox, Theme/Tokens, UI/Kit, UI/Minimap, UI/Phone and Bindings.xml.
+Handset textures, glyph atlas, and utility textures originate in Wuber 3.0.1.
+Hunter.tga was created for Huber. Inter fonts remain under SIL OFL 1.1.
+See Media/fonts/OFL.txt for credit and terms.
+
+Changes include a separate identity, saved variables and communication
+protocol, hunter and rider screens, party escorts, Pack alerts, route
+suggestions, timed fares, tour stops, trip history and a payment ledger.
+Huber 0.1.1 adds a header grip and per-character phone and mini positions.
+Wuber summon services, vendor features and network are not included.

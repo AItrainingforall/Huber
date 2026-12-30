@@ -1,0 +1,5 @@
+<Bindings>
+    <Binding name="HUBER_TOGGLE" category="BINDING_HEADER_HUBER">
+        if SlashCmdList and SlashCmdList.HUBER then SlashCmdList.HUBER("") end
+    </Binding>
+</Bindings>

@@ -1,0 +1,40 @@
+HUBER 0.1.1    /    Run with the Pack
+
+Install the Huber folder on both WoW Forever clients. With WoW closed,
+extract the ZIP into _forever_\Interface\AddOns. Check for exactly
+AddOns\Huber\Huber.toc and start WoW. Wuber can stay installed.
+
+Hold the left mouse button on the cheetah, title or clock and drag
+the phone. Drag the mini view separately. Each character remembers
+both positions. Type /huber reset to restore the default positions.
+
+Try a free private trip with a friend first.
+
+1. Hunter opens /huber escort. Choose Travel and Private, enter two
+   nearby stops, select Flat, type 0g and click Open for riders.
+2. Rider opens /huber book, finds the hunter, clicks View, then
+   Request escort. Use Refresh if needed.
+3. Hunter clicks Accept, then Invite. Rider accepts the WoW party
+   invitation and clicks Ready when the two characters meet.
+4. Hunter activates Aspect of the Pack. Check both buffs, click
+   Start escort and run together. The X minimizes an active trip.
+   Keep close and drop Pack manually before taking damage.
+5. Hunter clicks Mark arrival, then Confirm. At 0g there is no trade.
+   Rider chooses 1 to 5 stars and clicks Done. Hunter clicks Finish
+   escort. Check Trips on both characters and Gold on the hunter.
+
+Only players running Huber can see or book Huber offers. You may need
+a free chat channel slot. Connected means the channel is joined, not
+that another hunter has opened a route. No sample characters are live.
+
+Use /huber to toggle the phone. Right click the minimap cheetah to
+offer a ride. Use /huber map to toggle the button, /huber reset to
+recenter, /huber trips to see history and /huber gold for earnings.
+
+For paid runs enter gold yourself, check the other player, and accept
+the trade in WoW. If a confirmed trade was missed, the hunter can use
+Paid? after verifying the payment. That button only updates the ledger.
+Closing an unfinished trip cancels billing. Closing a trip never kicks
+a player. Each participant controls their own character.
+
+This build is for live testing. See NOTICE.txt and LICENSE for credits.
